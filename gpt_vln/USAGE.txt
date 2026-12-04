@@ -1,0 +1,49 @@
+GPT VLN V0 and ETP-R1 comparison
+
+Project directory: /home/pjk/ETP-R1
+Environment: conda activate rsi
+Python 3.7.12, CMake 3.14.0
+
+The default model is gpt-6.2-sol, approved after the gateway returned
+model gpt-6.1-sol for requests specifying gpt-6-astra.
+The API key and gateway URL are read from api.txt at runtime.
+Requests inherit the current localhost proxy environment.
+
+Run from the project directory with a fresh results directory:
+python -m gpt_vln.benchmark --root data/logs/new_vln_comparison --gpus 1 2 --workers 4
+
+Export a completed comparison:
+python -m gpt_vln.report --root data/logs/new_vln_comparison --output data/logs/new_vln_comparison/export
+
+The fixed subset is gpt_vln/subset20.json, sampled with seed 20261202.
+Environment seed 100 and navigation settings follow ETP-R1 evaluation.
+Both agents use control backtracking, ALLOW_SLIDING=True, and a
+15-high-level-action budget. Each worker runs one environment.
+
+The baseline invokes the original RLTrainer rollout and loads
+ data/logs/checkpoints/release_r2r_grpo/store/ckpt.iter270.pth.
+The added environment subclass records actions without altering control.
+
+GPT chooses inspect, move or stop using RGB images, the online graph,
+source-linked visual memories and actual execution feedback. Original
+waypoint and panorama computations remain as backend compatibility fields.
+Language/navigation scoring from ETP-R1 is bypassed in the GPT rollout.
+Graph binding events are captured during the original matching branches.
+Archived frontier evidence remains queryable after consumption.
+
+Each run stores per-episode metrics, actions, low-level trajectories,
+context/image references, raw API responses, token usage and timing.
+API logs omit authorization headers and replace image base64 payloads
+with references to separately saved images. Unknown usage on interrupted
+requests is reported separately when available.
+
+Metrics use the same ETP-R1 formulas. high_level_step in the original
+metric dictionary is zero-based; high_level_actions in the CSV is the
+actual action count. Total wall time includes worker startup and model
+loading. Summed episode time overlaps across concurrent workers.
+Reasoning tokens are included in output tokens; cached tokens are a
+subcategory of input tokens.
+
+The completed experiment is in data/logs/gpt_vln_comparison_parallel.
+Earlier route probes and functional tests are in
+ data/logs/gpt_vln_comparison and are excluded from the paired metrics.

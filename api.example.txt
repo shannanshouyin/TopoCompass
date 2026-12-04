@@ -1,0 +1,2 @@
+sk-EXAMPLE
+base_url = "https://your-gateway.example/v1"

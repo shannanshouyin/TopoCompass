@@ -1,0 +1,482 @@
+{
+  "344": {
+    "episode_id": 344,
+    "metrics": {
+      "steps_taken": 39.0,
+      "distance_to_goal": 1.1732449531555176,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 7.515285015106201,
+      "collisions": 0.0,
+      "spl": 0.7851781916977646,
+      "ndtw": 0.8249102377528662,
+      "sdtw": 0.8249102377528662,
+      "ghost_cnt": 15,
+      "high_level_step": 4
+    },
+    "episode_wall_seconds": 0.713339535985142,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1496": {
+    "episode_id": 1496,
+    "metrics": {
+      "steps_taken": 136.0,
+      "distance_to_goal": 8.569738388061523,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 22.32354164123535,
+      "collisions": 0.011111111111111112,
+      "spl": 0.0,
+      "ndtw": 0.17040780148914086,
+      "sdtw": 0.0,
+      "ghost_cnt": 43,
+      "high_level_step": 11
+    },
+    "episode_wall_seconds": 1.0965686989948153,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1750": {
+    "episode_id": 1750,
+    "metrics": {
+      "steps_taken": 236.0,
+      "distance_to_goal": 3.8630945682525635,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 35.26025390625,
+      "collisions": 0.06293706293706294,
+      "spl": 0.0,
+      "ndtw": 0.2617342396937949,
+      "sdtw": 0.0,
+      "ghost_cnt": 32,
+      "high_level_step": 13
+    },
+    "episode_wall_seconds": 5.670867475215346,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "485": {
+    "episode_id": 485,
+    "metrics": {
+      "steps_taken": 345.0,
+      "distance_to_goal": 8.454675674438477,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 43.70074462890625,
+      "collisions": 0.16292134831460675,
+      "spl": 0.0,
+      "ndtw": 7.732337845443524e-05,
+      "sdtw": 0.0,
+      "ghost_cnt": 34,
+      "high_level_step": 14
+    },
+    "episode_wall_seconds": 4.532749231904745,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "618": {
+    "episode_id": 618,
+    "metrics": {
+      "steps_taken": 51.0,
+      "distance_to_goal": 0.5057528018951416,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 9.303271293640137,
+      "collisions": 0.0,
+      "spl": 0.9975172182757748,
+      "ndtw": 0.9519555693364041,
+      "sdtw": 0.9519555693364041,
+      "ghost_cnt": 24,
+      "high_level_step": 7
+    },
+    "episode_wall_seconds": 2.581514745950699,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "972": {
+    "episode_id": 972,
+    "metrics": {
+      "steps_taken": 57.0,
+      "distance_to_goal": 1.8536773920059204,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 8.504493713378906,
+      "collisions": 0.0,
+      "spl": 0.7877458843223429,
+      "ndtw": 0.871793918388122,
+      "sdtw": 0.871793918388122,
+      "ghost_cnt": 17,
+      "high_level_step": 6
+    },
+    "episode_wall_seconds": 0.8844839036464691,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1120": {
+    "episode_id": 1120,
+    "metrics": {
+      "steps_taken": 46.0,
+      "distance_to_goal": 13.18916130065918,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 7.273196220397949,
+      "collisions": 0.0,
+      "spl": 0.0,
+      "ndtw": 0.45583332592056663,
+      "sdtw": 0.0,
+      "ghost_cnt": 20,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 3.5359004018828273,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1796": {
+    "episode_id": 1796,
+    "metrics": {
+      "steps_taken": 95.0,
+      "distance_to_goal": 11.423215866088867,
+      "success": 0.0,
+      "oracle_success": 1.0,
+      "path_length": 13.722501754760742,
+      "collisions": 0.03773584905660377,
+      "spl": 0.0,
+      "ndtw": 0.20657592157795684,
+      "sdtw": 0.0,
+      "ghost_cnt": 28,
+      "high_level_step": 8
+    },
+    "episode_wall_seconds": 2.5169327119365335,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1250": {
+    "episode_id": 1250,
+    "metrics": {
+      "steps_taken": 44.0,
+      "distance_to_goal": 1.128267526626587,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 9.871646881103516,
+      "collisions": 0.0,
+      "spl": 1.0,
+      "ndtw": 0.9189244695226071,
+      "sdtw": 0.9189244695226071,
+      "ghost_cnt": 21,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 5.907714134082198,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "683": {
+    "episode_id": 683,
+    "metrics": {
+      "steps_taken": 66.0,
+      "distance_to_goal": 0.6544327735900879,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 8.812414169311523,
+      "collisions": 0.225,
+      "spl": 0.7463606351440822,
+      "ndtw": 0.8918198641685626,
+      "sdtw": 0.8918198641685626,
+      "ghost_cnt": 27,
+      "high_level_step": 7
+    },
+    "episode_wall_seconds": 4.098574290983379,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1337": {
+    "episode_id": 1337,
+    "metrics": {
+      "steps_taken": 45.0,
+      "distance_to_goal": 11.195131301879883,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 7.250002384185791,
+      "collisions": 0.0,
+      "spl": 0.0,
+      "ndtw": 0.3665851456671836,
+      "sdtw": 0.0,
+      "ghost_cnt": 19,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 0.6893926900811493,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "484": {
+    "episode_id": 484,
+    "metrics": {
+      "steps_taken": 458.0,
+      "distance_to_goal": 11.533422470092773,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 64.0867919921875,
+      "collisions": 0.0038910505836575876,
+      "spl": 0.0,
+      "ndtw": 1.3539095490266577e-05,
+      "sdtw": 0.0,
+      "ghost_cnt": 33,
+      "high_level_step": 14
+    },
+    "episode_wall_seconds": 4.5404513836838305,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "637": {
+    "episode_id": 637,
+    "metrics": {
+      "steps_taken": 94.0,
+      "distance_to_goal": 2.9681649208068848,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 15.92998218536377,
+      "collisions": 0.03333333333333333,
+      "spl": 0.7351923637481945,
+      "ndtw": 0.7677415360686791,
+      "sdtw": 0.7677415360686791,
+      "ghost_cnt": 30,
+      "high_level_step": 10
+    },
+    "episode_wall_seconds": 0.9139738618396223,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1143": {
+    "episode_id": 1143,
+    "metrics": {
+      "steps_taken": 46.0,
+      "distance_to_goal": 0.956956684589386,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 6.515789031982422,
+      "collisions": 0.0,
+      "spl": 1.0,
+      "ndtw": 0.8951039729600283,
+      "sdtw": 0.8951039729600283,
+      "ghost_cnt": 17,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 4.828524372074753,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "272": {
+    "episode_id": 272,
+    "metrics": {
+      "steps_taken": 42.0,
+      "distance_to_goal": 2.2282443046569824,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 8.148231506347656,
+      "collisions": 0.0,
+      "spl": 0.6249150284876943,
+      "ndtw": 0.7456516209882506,
+      "sdtw": 0.7456516209882506,
+      "ghost_cnt": 19,
+      "high_level_step": 6
+    },
+    "episode_wall_seconds": 4.297533962875605,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "24": {
+    "episode_id": 24,
+    "metrics": {
+      "steps_taken": 36.0,
+      "distance_to_goal": 5.450509071350098,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 5.671535968780518,
+      "collisions": 0.0,
+      "spl": 0.0,
+      "ndtw": 0.6467142359796064,
+      "sdtw": 0.0,
+      "ghost_cnt": 15,
+      "high_level_step": 4
+    },
+    "episode_wall_seconds": 0.46671495912596583,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "1037": {
+    "episode_id": 1037,
+    "metrics": {
+      "steps_taken": 102.0,
+      "distance_to_goal": 0.47678342461586,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 13.741732597351074,
+      "collisions": 0.18032786885245902,
+      "spl": 0.6183334581374146,
+      "ndtw": 0.7650373379902806,
+      "sdtw": 0.7650373379902806,
+      "ghost_cnt": 32,
+      "high_level_step": 12
+    },
+    "episode_wall_seconds": 1.0843152813613415,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "18": {
+    "episode_id": 18,
+    "metrics": {
+      "steps_taken": 53.0,
+      "distance_to_goal": 7.5131025314331055,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 9.003944396972656,
+      "collisions": 0.02702702702702703,
+      "spl": 0.0,
+      "ndtw": 0.6721245501178184,
+      "sdtw": 0.0,
+      "ghost_cnt": 22,
+      "high_level_step": 6
+    },
+    "episode_wall_seconds": 5.050402292050421,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "74": {
+    "episode_id": 74,
+    "metrics": {
+      "steps_taken": 205.0,
+      "distance_to_goal": 5.991825103759766,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 31.25000762939453,
+      "collisions": 0.0,
+      "spl": 0.0,
+      "ndtw": 0.04290169596882509,
+      "sdtw": 0.0,
+      "ghost_cnt": 34,
+      "high_level_step": 12
+    },
+    "episode_wall_seconds": 2.5866174092516303,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  },
+  "310": {
+    "episode_id": 310,
+    "metrics": {
+      "steps_taken": 84.0,
+      "distance_to_goal": 1.450782060623169,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 13.0,
+      "collisions": 0.0,
+      "spl": 0.5162779367887057,
+      "ndtw": 0.664574757878039,
+      "sdtw": 0.664574757878039,
+      "ghost_cnt": 24,
+      "high_level_step": 7
+    },
+    "episode_wall_seconds": 1.4302495359443128,
+    "usage": {
+      "requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "api_seconds": 0.0
+    }
+  }
+}

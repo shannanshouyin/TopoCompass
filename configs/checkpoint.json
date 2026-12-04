@@ -1,0 +1,6 @@
+{
+  "upstream": "https://github.com/Cepillar/ETP-R1",
+  "upstream_commit": "1570c82c1a6acde9d7d55ad8b9d3f02682152b1f",
+  "checkpoint": "data/logs/checkpoints/release_r2r_grpo/store/ckpt.iter270.pth",
+  "sha256": "8f90cebba7eefb9648054aa74e8c8664f23e643073ef033b99edfbe85c54f61c"
+}

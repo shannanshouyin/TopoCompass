@@ -1,0 +1,88 @@
+{
+  "split": "val_unseen",
+  "seed": 20261202,
+  "selection": "random.sample over episode_id-sorted full split",
+  "dataset_sha256": "6140b46759fe332ee96aa849d4bb64e1c1829b8f65acee127355040a6ee23484",
+  "episodes": [
+    {
+      "episode_id": "344",
+      "scene_id": "mp3d/Z6MFQCViBuw/Z6MFQCViBuw.glb"
+    },
+    {
+      "episode_id": "1250",
+      "scene_id": "mp3d/Z6MFQCViBuw/Z6MFQCViBuw.glb"
+    },
+    {
+      "episode_id": "637",
+      "scene_id": "mp3d/EU6Fwq7SyZv/EU6Fwq7SyZv.glb"
+    },
+    {
+      "episode_id": "24",
+      "scene_id": "mp3d/TbHJrupSAjP/TbHJrupSAjP.glb"
+    },
+    {
+      "episode_id": "1496",
+      "scene_id": "mp3d/Z6MFQCViBuw/Z6MFQCViBuw.glb"
+    },
+    {
+      "episode_id": "1796",
+      "scene_id": "mp3d/X7HyMhZNoso/X7HyMhZNoso.glb"
+    },
+    {
+      "episode_id": "272",
+      "scene_id": "mp3d/2azQ1b91cZZ/2azQ1b91cZZ.glb"
+    },
+    {
+      "episode_id": "1037",
+      "scene_id": "mp3d/TbHJrupSAjP/TbHJrupSAjP.glb"
+    },
+    {
+      "episode_id": "485",
+      "scene_id": "mp3d/EU6Fwq7SyZv/EU6Fwq7SyZv.glb"
+    },
+    {
+      "episode_id": "1120",
+      "scene_id": "mp3d/TbHJrupSAjP/TbHJrupSAjP.glb"
+    },
+    {
+      "episode_id": "484",
+      "scene_id": "mp3d/EU6Fwq7SyZv/EU6Fwq7SyZv.glb"
+    },
+    {
+      "episode_id": "18",
+      "scene_id": "mp3d/2azQ1b91cZZ/2azQ1b91cZZ.glb"
+    },
+    {
+      "episode_id": "618",
+      "scene_id": "mp3d/X7HyMhZNoso/X7HyMhZNoso.glb"
+    },
+    {
+      "episode_id": "972",
+      "scene_id": "mp3d/EU6Fwq7SyZv/EU6Fwq7SyZv.glb"
+    },
+    {
+      "episode_id": "1143",
+      "scene_id": "mp3d/QUCTc6BB5sX/QUCTc6BB5sX.glb"
+    },
+    {
+      "episode_id": "74",
+      "scene_id": "mp3d/zsNo4HB9uLZ/zsNo4HB9uLZ.glb"
+    },
+    {
+      "episode_id": "1750",
+      "scene_id": "mp3d/QUCTc6BB5sX/QUCTc6BB5sX.glb"
+    },
+    {
+      "episode_id": "683",
+      "scene_id": "mp3d/oLBMNvg9in8/oLBMNvg9in8.glb"
+    },
+    {
+      "episode_id": "1337",
+      "scene_id": "mp3d/X7HyMhZNoso/X7HyMhZNoso.glb"
+    },
+    {
+      "episode_id": "310",
+      "scene_id": "mp3d/x8F5xyUWy9e/x8F5xyUWy9e.glb"
+    }
+  ]
+}

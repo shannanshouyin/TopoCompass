@@ -1,0 +1,35 @@
+{
+  "episodes": 20,
+  "failed_episode_ids": [],
+  "metrics": {
+    "steps_taken": 83.45,
+    "distance_to_goal": 2.2243631705641747,
+    "success": 0.85,
+    "oracle_success": 0.9,
+    "path_length": 12.572493433952332,
+    "collisions": 0.039605319129240465,
+    "spl": 0.6329843335026285,
+    "ndtw": 0.6522898560217704,
+    "sdtw": 0.6114856312436221,
+    "ghost_cnt": 25.75,
+    "high_level_step": 7.95
+  },
+  "total_wall_seconds": 1633.6404526359402,
+  "episode_wall_seconds": 5815.75653209351,
+  "usage": {
+    "requests": 189,
+    "input_tokens": 724972,
+    "output_tokens": 21849,
+    "cached_input_tokens": 0,
+    "reasoning_tokens": 18019,
+    "total_tokens": 746821,
+    "api_seconds": 5741.061958059203,
+    "failed_requests": 0,
+    "requests_without_usage": 0
+  },
+  "workers": 4,
+  "gpus": [
+    1,
+    2
+  ]
+}

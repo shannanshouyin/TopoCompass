@@ -1,0 +1,562 @@
+{
+  "344": {
+    "episode_id": "344",
+    "metrics": {
+      "steps_taken": 41.0,
+      "distance_to_goal": 1.4875386953353882,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 7.696348190307617,
+      "collisions": 0.0,
+      "spl": 0.7667062030386833,
+      "ndtw": 0.8211447261792144,
+      "sdtw": 0.8211447261792144,
+      "ghost_cnt": 17,
+      "high_level_step": 4
+    },
+    "episode_wall_seconds": 270.64443380292505,
+    "usage": {
+      "requests": 5,
+      "input_tokens": 14210,
+      "output_tokens": 605,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 501,
+      "total_tokens": 14815,
+      "api_seconds": 269.60625524492934,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1496": {
+    "episode_id": "1496",
+    "metrics": {
+      "steps_taken": 112.0,
+      "distance_to_goal": 0.24018621444702148,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 21.601526260375977,
+      "collisions": 0.0,
+      "spl": 0.6915127040310466,
+      "ndtw": 0.2825835246404044,
+      "sdtw": 0.2825835246404044,
+      "ghost_cnt": 45,
+      "high_level_step": 11
+    },
+    "episode_wall_seconds": 144.15567065682262,
+    "usage": {
+      "requests": 12,
+      "input_tokens": 53142,
+      "output_tokens": 2105,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 1854,
+      "total_tokens": 55247,
+      "api_seconds": 142.77827117173,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1750": {
+    "episode_id": "1750",
+    "metrics": {
+      "steps_taken": 133.0,
+      "distance_to_goal": 0.5310854911804199,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 19.24014663696289,
+      "collisions": 0.1728395061728395,
+      "spl": 0.7821293600775147,
+      "ndtw": 0.8614685812151962,
+      "sdtw": 0.8614685812151962,
+      "ghost_cnt": 33,
+      "high_level_step": 12
+    },
+    "episode_wall_seconds": 469.93847847217694,
+    "usage": {
+      "requests": 13,
+      "input_tokens": 47958,
+      "output_tokens": 1152,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 882,
+      "total_tokens": 49110,
+      "api_seconds": 461.96477269474417,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "485": {
+    "episode_id": "485",
+    "metrics": {
+      "steps_taken": 49.0,
+      "distance_to_goal": 1.5954233407974243,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 9.51475715637207,
+      "collisions": 0.0,
+      "spl": 0.8337290790187699,
+      "ndtw": 0.8732042754463651,
+      "sdtw": 0.8732042754463651,
+      "ghost_cnt": 22,
+      "high_level_step": 6
+    },
+    "episode_wall_seconds": 251.71515589719638,
+    "usage": {
+      "requests": 7,
+      "input_tokens": 21387,
+      "output_tokens": 634,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 492,
+      "total_tokens": 22021,
+      "api_seconds": 247.13780548563227,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "618": {
+    "episode_id": "618",
+    "metrics": {
+      "steps_taken": 65.0,
+      "distance_to_goal": 0.43793782591819763,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 10.80355167388916,
+      "collisions": 0.0,
+      "spl": 0.8589928184567119,
+      "ndtw": 0.903950128831604,
+      "sdtw": 0.903950128831604,
+      "ghost_cnt": 24,
+      "high_level_step": 7
+    },
+    "episode_wall_seconds": 234.12693323893473,
+    "usage": {
+      "requests": 8,
+      "input_tokens": 27776,
+      "output_tokens": 766,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 609,
+      "total_tokens": 28542,
+      "api_seconds": 230.0707858754322,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "972": {
+    "episode_id": "972",
+    "metrics": {
+      "steps_taken": 51.0,
+      "distance_to_goal": 0.6756141781806946,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 8.64631462097168,
+      "collisions": 0.05555555555555555,
+      "spl": 0.7748249068695804,
+      "ndtw": 0.39727519278107165,
+      "sdtw": 0.39727519278107165,
+      "ghost_cnt": 19,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 286.00772490911186,
+    "usage": {
+      "requests": 6,
+      "input_tokens": 17731,
+      "output_tokens": 792,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 667,
+      "total_tokens": 18523,
+      "api_seconds": 284.8779965573922,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1120": {
+    "episode_id": "1120",
+    "metrics": {
+      "steps_taken": 166.0,
+      "distance_to_goal": 1.55429208278656,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 21.74279022216797,
+      "collisions": 0.011904761904761904,
+      "spl": 0.43772718133557625,
+      "ndtw": 0.4988609100610201,
+      "sdtw": 0.4988609100610201,
+      "ghost_cnt": 39,
+      "high_level_step": 14
+    },
+    "episode_wall_seconds": 478.1660109004006,
+    "usage": {
+      "requests": 17,
+      "input_tokens": 72080,
+      "output_tokens": 2876,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 2530,
+      "total_tokens": 74956,
+      "api_seconds": 470.98095205333084,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1796": {
+    "episode_id": "1796",
+    "metrics": {
+      "steps_taken": 182.0,
+      "distance_to_goal": 11.649173736572266,
+      "success": 0.0,
+      "oracle_success": 1.0,
+      "path_length": 22.78639793395996,
+      "collisions": 0.02247191011235955,
+      "spl": 0.0,
+      "ndtw": 0.04623299055886286,
+      "sdtw": 0.0,
+      "ghost_cnt": 43,
+      "high_level_step": 14
+    },
+    "episode_wall_seconds": 386.2991374633275,
+    "usage": {
+      "requests": 14,
+      "input_tokens": 61442,
+      "output_tokens": 1198,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 914,
+      "total_tokens": 62640,
+      "api_seconds": 382.147093356587,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1250": {
+    "episode_id": "1250",
+    "metrics": {
+      "steps_taken": 21.0,
+      "distance_to_goal": 12.56428337097168,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 2.0258874893188477,
+      "collisions": 0.0,
+      "spl": 0.0,
+      "ndtw": 0.16828447026991886,
+      "sdtw": 0.0,
+      "ghost_cnt": 9,
+      "high_level_step": 1
+    },
+    "episode_wall_seconds": 78.62435201881453,
+    "usage": {
+      "requests": 2,
+      "input_tokens": 4241,
+      "output_tokens": 37,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "total_tokens": 4278,
+      "api_seconds": 72.72697797277942,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "683": {
+    "episode_id": "683",
+    "metrics": {
+      "steps_taken": 61.0,
+      "distance_to_goal": 0.53037428855896,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 8.652666091918945,
+      "collisions": 0.3076923076923077,
+      "spl": 0.7601401656655621,
+      "ndtw": 0.8936624075648225,
+      "sdtw": 0.8936624075648225,
+      "ghost_cnt": 25,
+      "high_level_step": 7
+    },
+    "episode_wall_seconds": 284.0614607366733,
+    "usage": {
+      "requests": 8,
+      "input_tokens": 26301,
+      "output_tokens": 1079,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 918,
+      "total_tokens": 27380,
+      "api_seconds": 279.04885244136676,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1337": {
+    "episode_id": "1337",
+    "metrics": {
+      "steps_taken": 50.0,
+      "distance_to_goal": 0.5216187834739685,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 7.750000953674316,
+      "collisions": 0.0,
+      "spl": 1.0,
+      "ndtw": 0.934270992783206,
+      "sdtw": 0.934270992783206,
+      "ghost_cnt": 20,
+      "high_level_step": 6
+    },
+    "episode_wall_seconds": 283.1602844069712,
+    "usage": {
+      "requests": 7,
+      "input_tokens": 22402,
+      "output_tokens": 237,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 101,
+      "total_tokens": 22639,
+      "api_seconds": 282.23976190248504,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "484": {
+    "episode_id": "484",
+    "metrics": {
+      "steps_taken": 38.0,
+      "distance_to_goal": 0.5481238961219788,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 7.764164924621582,
+      "collisions": 0.0,
+      "spl": 1.0,
+      "ndtw": 0.9575094955424536,
+      "sdtw": 0.9575094955424536,
+      "ghost_cnt": 19,
+      "high_level_step": 6
+    },
+    "episode_wall_seconds": 67.47547553991899,
+    "usage": {
+      "requests": 7,
+      "input_tokens": 20874,
+      "output_tokens": 309,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 173,
+      "total_tokens": 21183,
+      "api_seconds": 61.90035872766748,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "637": {
+    "episode_id": "637",
+    "metrics": {
+      "steps_taken": 87.0,
+      "distance_to_goal": 0.31917327642440796,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 14.535749435424805,
+      "collisions": 0.03508771929824561,
+      "spl": 0.8057101774733467,
+      "ndtw": 0.7379277248317797,
+      "sdtw": 0.7379277248317797,
+      "ghost_cnt": 35,
+      "high_level_step": 10
+    },
+    "episode_wall_seconds": 153.29361593769863,
+    "usage": {
+      "requests": 11,
+      "input_tokens": 41561,
+      "output_tokens": 859,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 635,
+      "total_tokens": 42420,
+      "api_seconds": 151.95016016671434,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1143": {
+    "episode_id": "1143",
+    "metrics": {
+      "steps_taken": 193.0,
+      "distance_to_goal": 1.1564186811447144,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 24.53257179260254,
+      "collisions": 0.0,
+      "spl": 0.26795483688436433,
+      "ndtw": 0.18615044618557097,
+      "sdtw": 0.18615044618557097,
+      "ghost_cnt": 36,
+      "high_level_step": 14
+    },
+    "episode_wall_seconds": 679.9999290071428,
+    "usage": {
+      "requests": 17,
+      "input_tokens": 81345,
+      "output_tokens": 2753,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 2407,
+      "total_tokens": 84098,
+      "api_seconds": 673.1412604814395,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "272": {
+    "episode_id": "272",
+    "metrics": {
+      "steps_taken": 110.0,
+      "distance_to_goal": 0.7509582042694092,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 15.148238182067871,
+      "collisions": 0.0,
+      "spl": 0.3361415540680703,
+      "ndtw": 0.484945878799177,
+      "sdtw": 0.484945878799177,
+      "ghost_cnt": 22,
+      "high_level_step": 7
+    },
+    "episode_wall_seconds": 427.637201604899,
+    "usage": {
+      "requests": 12,
+      "input_tokens": 57176,
+      "output_tokens": 1971,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 1730,
+      "total_tokens": 59147,
+      "api_seconds": 421.83745379932225,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "24": {
+    "episode_id": "24",
+    "metrics": {
+      "steps_taken": 60.0,
+      "distance_to_goal": 7.289624214172363,
+      "success": 0.0,
+      "oracle_success": 0.0,
+      "path_length": 9.31963062286377,
+      "collisions": 0.0,
+      "spl": 0.0,
+      "ndtw": 0.6015670347341802,
+      "sdtw": 0.0,
+      "ghost_cnt": 21,
+      "high_level_step": 7
+    },
+    "episode_wall_seconds": 304.2340479088016,
+    "usage": {
+      "requests": 8,
+      "input_tokens": 25176,
+      "output_tokens": 596,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 435,
+      "total_tokens": 25772,
+      "api_seconds": 303.14042072044685,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "1037": {
+    "episode_id": "1037",
+    "metrics": {
+      "steps_taken": 115.0,
+      "distance_to_goal": 0.23293203115463257,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 15.935175895690918,
+      "collisions": 0.15714285714285714,
+      "spl": 0.5332211638791775,
+      "ndtw": 0.6637316641762837,
+      "sdtw": 0.6637316641762837,
+      "ghost_cnt": 32,
+      "high_level_step": 13
+    },
+    "episode_wall_seconds": 466.4019317110069,
+    "usage": {
+      "requests": 17,
+      "input_tokens": 77814,
+      "output_tokens": 2605,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 2255,
+      "total_tokens": 80419,
+      "api_seconds": 464.9398264619522,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "18": {
+    "episode_id": "18",
+    "metrics": {
+      "steps_taken": 47.0,
+      "distance_to_goal": 0.5812262296676636,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 8.253948211669922,
+      "collisions": 0.029411764705882353,
+      "spl": 1.0,
+      "ndtw": 0.9551020806812831,
+      "sdtw": 0.9551020806812831,
+      "ghost_cnt": 18,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 142.53761500818655,
+    "usage": {
+      "requests": 6,
+      "input_tokens": 17392,
+      "output_tokens": 387,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 268,
+      "total_tokens": 17779,
+      "api_seconds": 137.5677169621922,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "74": {
+    "episode_id": "74",
+    "metrics": {
+      "steps_taken": 51.0,
+      "distance_to_goal": 1.239168643951416,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 8.250001907348633,
+      "collisions": 0.0,
+      "spl": 0.8851568314160824,
+      "ndtw": 0.9038222669859505,
+      "sdtw": 0.9038222669859505,
+      "ghost_cnt": 17,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 227.4450677386485,
+    "usage": {
+      "requests": 6,
+      "input_tokens": 17597,
+      "output_tokens": 405,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 286,
+      "total_tokens": 18002,
+      "api_seconds": 224.66305400244892,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  },
+  "310": {
+    "episode_id": "310",
+    "metrics": {
+      "steps_taken": 37.0,
+      "distance_to_goal": 0.5821102261543274,
+      "success": 1.0,
+      "oracle_success": 1.0,
+      "path_length": 7.250000476837158,
+      "collisions": 0.0,
+      "spl": 0.9257396878380816,
+      "ndtw": 0.8741023281670404,
+      "sdtw": 0.8741023281670404,
+      "ghost_cnt": 19,
+      "high_level_step": 5
+    },
+    "episode_wall_seconds": 179.83200513385236,
+    "usage": {
+      "requests": 6,
+      "input_tokens": 17367,
+      "output_tokens": 483,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 362,
+      "total_tokens": 17850,
+      "api_seconds": 178.3421819806099,
+      "failed_requests": 0,
+      "requests_without_usage": 0
+    }
+  }
+}
