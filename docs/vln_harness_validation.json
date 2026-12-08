@@ -1,0 +1,65 @@
+{
+  "scope": [
+    "r2r",
+    "rxr",
+    "hm3d_v2",
+    "ovon"
+  ],
+  "shared_tools": [
+    "movement.py",
+    "experience.py",
+    "decision.py",
+    "graph.py",
+    "harness_config.py"
+  ],
+  "tests": {
+    "objectnav_shared_features": 12,
+    "native_vln_adapter_and_rollout": 11,
+    "existing_gt": 6,
+    "graph_predecessor": 1,
+    "total": 30,
+    "status": "passed"
+  },
+  "preflights": {
+    "r2r": {
+      "episodes": 1839,
+      "task_assets": {
+        "episodes": 1839,
+        "scenes": 11,
+        "GT_reference_paths": "present",
+        "scene_assets": "present"
+      },
+      "API_requests": 0
+    },
+    "rxr_all": {
+      "episodes": 11006,
+      "task_assets": {
+        "episodes": 11006,
+        "scenes": 11,
+        "GT_reference_paths": "present",
+        "scene_assets": "present"
+      },
+      "API_requests": 0
+    },
+    "rxr_en_us": {
+      "episodes": 1223,
+      "task_assets": {
+        "episodes": 1223,
+        "scenes": 11,
+        "GT_reference_paths": "present",
+        "scene_assets": "present"
+      },
+      "API_requests": 0
+    }
+  },
+  "real_API_requests": 0,
+  "real_GPU_rollouts": 0,
+  "original_V0_hashes": "9/9 unchanged",
+  "R2R_remains_paused": true,
+  "deployment": "/data/pjk/benchmarks/harness_features_vln_20261208",
+  "limitations": [
+    "Extended response schema not exercised against live gateway.",
+    "No navigation or token-efficiency claim.",
+    "Native start poses preserved; passing Rand100 IDs does not reproduce Open-Nav headings."
+  ]
+}

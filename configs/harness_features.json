@@ -1,0 +1,7 @@
+{
+  "movement_validation": true,
+  "experience_mode": "on_demand",
+  "arrival_tolerance_m": 0.35,
+  "minimum_progress_m": 0.03,
+  "stall_steps": 3
+}

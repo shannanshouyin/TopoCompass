@@ -2,7 +2,7 @@
 import os,sys,json,contextlib,time
 from pathlib import Path
 os.environ.setdefault('OMP_NUM_THREADS','1');os.environ.setdefault('MKL_NUM_THREADS','1')
-ROOT=Path(__file__).resolve().parents[1];os.chdir(str(ROOT));sys.path.insert(0,str(ROOT))
+ROOT=Path(os.environ.get('TOPOCOMPASS_PROJECT_ROOT',str(Path(__file__).resolve().parents[1]))).resolve();os.chdir(str(ROOT));sys.path.insert(0,str(ROOT))
 with contextlib.redirect_stdout(sys.stderr):
  import gpt_vln.runner  # preserve the proven native-library import order
  import numpy as np,torch,clip

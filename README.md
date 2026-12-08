@@ -8,7 +8,7 @@ TopoCompass V0 借用 ETP-R1 的在线拓扑图、航点生成和底层连续控
 - [HM3D-v2 / OVON 环境、数据与 20-case 运行说明](docs/BENCHMARKS.md)：`benchmarks/`，独立 Habitat-Sim 环境和 ETP 推理后端。
 - [本次发布清单与验证说明](docs/RELEASE_20261208.md)。
 
-GT 经验仅注入 R2R；HM3D-v2 / OVON 当前采用无经验库的 V0 风格规划器。完整经验库作为独立数据文件分发，不放入代码仓库。以下原 V0 运行说明仍然适用。
+HM3D-v2 / OVON 已接入可选的移动结果校验及分层按需经验检索，详见 [接入说明](docs/HARNESS_FEATURES.md)。默认开关关闭；`configs/harness_features.json` 同时开启两项。R2R／RxR 也可通过独立 `vln_harness` 入口开启相同功能，见 [VLN 接入说明](docs/VLN_HARNESS_FEATURES.md)；原始 V0 入口保持不变。完整经验库作为独立数据文件分发，不放入代码仓库。以下原 V0 运行说明仍然适用。
 
 ## 架构与决策
 

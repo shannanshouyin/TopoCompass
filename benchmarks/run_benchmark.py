@@ -7,7 +7,10 @@ os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
 import numpy as np
 from common import PROJECT,BASE,RUN,GPU4_LOCK,write,append
 from evaluation import validate_existing_results
-from graph import BoundGraphMap
+from graph import BoundGraphMap,ValidatedGraphMap
+from movement import execute_checked,FailedMoves
+from experience import FeaturePlanner,valid_recall
+from harness_config import load_config,freeze_protocol
 from memory import Memory
 from planner import Planner,OperationalError,image_content
 from simulator import BenchmarkSimulator
@@ -35,21 +38,11 @@ class Backend:
    except Exception:self.proc.terminate();self.proc.wait(timeout=15)
   self.log.close()
 
-def choose(planner,memory,snapshot,panorama,step):
- paths=[panorama];messages=[{'role':'user','content':[{'type':'input_text','text':json.dumps(snapshot,default=lambda v:np.asarray(v).tolist())},image_content(panorama)]}];inspections=0;corrections=0
- while True:
-  write(memory.root/('context_%03d_%d_%d.json'%(step,inspections,corrections)),{'snapshot':snapshot,'image_paths':paths,'inspect_count':inspections})
-  decision=planner.decide(step,messages);action,target=decision['action'],decision['node_id'];legal={'move':snapshot['legal_move_ids'],'stop':snapshot['legal_stop_ids'],'inspect':snapshot['legal_inspect_ids'] if inspections<2 else []}
-  messages.append({'role':'assistant','content':[{'type':'output_text','text':json.dumps(decision)}]})
-  if target not in legal.get(action,[]):
-   if corrections>=1:raise OperationalError('Repeated illegal action target')
-   corrections+=1;messages.append({'role':'user','content':[{'type':'input_text','text':'Invalid action. Choose a legal target: '+json.dumps(legal)}]});continue
-  append(memory.root/'decisions.jsonl',{'step':step,'decision':decision})
-  if action!='inspect':return decision
-  inspections+=1;record,images=memory.inspect(target);paths.extend(images);messages.append({'role':'user','content':[{'type':'input_text','text':json.dumps({'inspected_node':record,'remaining_inspections':2-inspections},default=lambda v:np.asarray(v).tolist())}]+[image_content(p) for p in images]})
+from decision import choose
 
-def run_case(benchmark,case,root,backend):
- started=time.monotonic();root.mkdir(parents=True,exist_ok=True);planner=Planner(benchmark,root);memory=Memory(root);graph=BoundGraphMap(False,.5,True,0);sim=None;previous=None;feedback=None
+def run_case(benchmark,case,root,backend,config=None):
+ config=config or load_config()
+ started=time.monotonic();root.mkdir(parents=True,exist_ok=True);planner=FeaturePlanner(benchmark,root,config);memory=Memory(root);graph=(ValidatedGraphMap if config['movement_validation'] else BoundGraphMap)(False,.5,True,0);failed_moves=FailedMoves();sim=None;previous=None;feedback=None
  try:
   sim=BenchmarkSimulator(benchmark,case,root);model_steps=0;backend_seconds=0.
   while not sim.done and sim.steps<sim.budget and model_steps<200:
@@ -60,26 +53,38 @@ def run_case(benchmark,case,root,backend):
    observation={('rgb' if i==0 else 'rgb_'+str(i*30)):rgb[i] for i in range(12)};waypoints={'cand_angles':[wp['angles']],'cand_distances':[wp['distances']],'cand_img_idxes':[wp['view_indices']]}
    panorama=memory.observe(graph,node,model_steps,observation,pos,ori,waypoints);snapshot=memory.snapshot(graph,node,model_steps,pos,ori,sim.instruction,feedback)
    snapshot['primitive_steps_remaining']=sim.budget-sim.steps
+   if config['movement_validation']:
+    suppressed=failed_moves.suppressed(graph,pos,model_steps);snapshot['suppressed_move_ids']=suppressed
+    snapshot['legal_move_ids']=[key for key in snapshot['legal_move_ids'] if key not in suppressed]
+   if config['experience_mode']=='on_demand':
+    snapshot['memory_tools']={'scopes':['training_prior','episode_memory'],'max_recalls':2,'episode_receipts':len(planner.experience.receipts)}
    if benchmark=='lhpr':snapshot['previous_subtask_stop_declarations']=sim.stops
    decision=choose(planner,memory,snapshot,panorama,model_steps);target=decision['node_id'];before=sim.position();old_steps=sim.steps;old_distance=sim.distance;old_stage=sim.stage
-   if decision['action']=='move':
-    _,front=graph.front_to_ghost_dist(target);destination=graph.ghost_aug_pos[target].copy()
-    for vp in graph.shortest_path[node][front][1:]:sim.move_to(graph.node_pos[vp])
-    sim.move_to(destination);graph.delete_ghost(target);previous=front
+   if config['movement_validation']:
+    feedback=execute_checked(sim,graph,node,decision,config);previous=feedback['graph_predecessor']
+    failed_moves.record(feedback,model_steps)
+    append(root/'movement_receipts.jsonl',dict(feedback,step=model_steps))
    else:
-    destination=graph.node_pos[target].copy()
-    for vp in graph.shortest_path[node][target][1:]:sim.move_to(graph.node_pos[vp])
-    sim.stop_stage();previous=target
-   feedback={'action':decision['action'],'target_node_id':target,'target_position_snapshot':destination.tolist(),'position_before':before.tolist(),'position_after':sim.position().tolist(),'target_residual_m':float(np.linalg.norm(sim.position()-destination)),'low_level_steps':sim.steps-old_steps,'traveled_distance_m':sim.distance-old_distance,'subtask_stop_declared':sim.stage!=old_stage,'graph_predecessor':previous}
+    if decision['action']=='move':
+     _,front=graph.front_to_ghost_dist(target);destination=graph.ghost_aug_pos[target].copy()
+     for vp in graph.shortest_path[node][front][1:]:sim.move_to(graph.node_pos[vp])
+     sim.move_to(destination);graph.delete_ghost(target);previous=front
+    else:
+     destination=graph.node_pos[target].copy()
+     for vp in graph.shortest_path[node][target][1:]:sim.move_to(graph.node_pos[vp])
+     sim.stop_stage();previous=target
+    feedback={'action':decision['action'],'target_node_id':target,'target_position_snapshot':destination.tolist(),'position_before':before.tolist(),'position_after':sim.position().tolist(),'target_residual_m':float(np.linalg.norm(sim.position()-destination)),'low_level_steps':sim.steps-old_steps,'traveled_distance_m':sim.distance-old_distance,'subtask_stop_declared':sim.stage!=old_stage,'graph_predecessor':previous}
+   if config['experience_mode']!='off':planner.experience.record(feedback,model_steps)
    memory.history.append(feedback);model_steps+=1
    write(root/'progress.json',{'high_level_steps':model_steps,'low_level_steps':sim.steps,'stop_declarations':sim.stops,'updated_unix':time.time()})
    write(root.parent.parent/'status.json',{'state':'running','benchmark':benchmark,'case_id':case['case_id'],'high_level_steps':model_steps,'low_level_steps':sim.steps,'updated_unix':time.time(),'pid':os.getpid(),'gpu':PHYSICAL_GPU})
-  result={'case_id':case['case_id'],'benchmark':benchmark,'metrics':sim.results(),'usage':planner.usage,'episode_wall_seconds':time.monotonic()-started,'backend_seconds':backend_seconds,'high_level_decisions':model_steps,'termination':'all_stops' if sim.done else 'primitive_budget' if sim.steps>=sim.budget else 'high_level_safety_budget'}
+  result={'case_id':case['case_id'],'benchmark':benchmark,'metrics':sim.results(),'usage':planner.usage,'episode_wall_seconds':time.monotonic()-started,'backend_seconds':backend_seconds,'high_level_decisions':model_steps,'harness_config':config,'experience_usage':planner.experience.stats,'movement_validation_counts':{state:sum(f.get('execution_status')==state for f in memory.history) for state in ['reached','blocked','partial']},'termination':'all_stops' if sim.done else 'primitive_budget' if sim.steps>=sim.budget else 'high_level_safety_budget'}
   write(root/'result.json',result);write(root/'status.json',{'state':'completed'});return result
  except Exception as e:
   write(root/'operational_error.json',{'type':type(e).__name__,'error':str(e),'usage':planner.usage,'elapsed_seconds':time.monotonic()-started});raise
  finally:
   if sim is not None:sim.close()
+  planner.close()
 
 def aggregate(root,benchmark):
  records=[json.loads(p.read_text()) for p in sorted(root.glob('episodes/*/result.json'))];metrics={};usage={}
@@ -94,6 +99,8 @@ def aggregate(root,benchmark):
  for p in list(root.glob('episodes/*/usage.json'))+list(root.glob('incomplete_attempts/*/episodes/*/usage.json')):
   for k,v in json.loads(p.read_text()).items():usage[k]=usage.get(k,0)+v
  result={'benchmark':benchmark,'completed':len(records),'expected':20,'metrics':metrics,'actual_usage':usage,'accepted_episode_wall_seconds':sum(x['episode_wall_seconds'] for x in records),'updated_unix':time.time(),'complete':len(records)==20}
+ result['experience_usage']={key:sum(record.get('experience_usage',{}).get(key,0) for record in records) for key in ['queries','training_queries','episode_queries','cache_hits','returned_characters']}
+ result['movement_validation_counts']={state:sum(record.get('movement_validation_counts',{}).get(state,0) for record in records) for state in ['reached','blocked','partial']}
  write(root/'summary.json',result)
  if benchmark=='lhpr' and RUN.name=='lhpr_graphfix20_20261206':
   from compare_lhpr_graphfix import report
@@ -112,8 +119,9 @@ def wait_for_resources(root):
   time.sleep(15)
 
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--benchmark',choices=['ovon','lhpr','hm3d_v2'],required=True);ap.add_argument('--smoke',action='store_true');ap.add_argument('--limit',type=int);args=ap.parse_args();benchmark=args.benchmark
- root=RUN/('smoke_'+benchmark if args.smoke else benchmark);root.mkdir(parents=True,exist_ok=True);GPU4_LOCK.parent.mkdir(parents=True,exist_ok=True);lock=GPU4_LOCK.open('a');write(root/'status.json',{'state':'waiting_for_navigation_lock','pid':os.getpid(),'updated_unix':time.time()});fcntl.flock(lock,fcntl.LOCK_EX)
+ ap=argparse.ArgumentParser();ap.add_argument('--benchmark',choices=['ovon','lhpr','hm3d_v2'],required=True);ap.add_argument('--smoke',action='store_true');ap.add_argument('--limit',type=int);ap.add_argument('--harness-config',default=os.environ.get('BENCHMARK_HARNESS_CONFIG'));ap.add_argument('--movement-validation',choices=['on','off']);ap.add_argument('--experience-mode',choices=['off','legacy','on_demand']);args=ap.parse_args();benchmark=args.benchmark;config=load_config(args.harness_config,None if args.movement_validation is None else args.movement_validation=='on',args.experience_mode)
+ root=RUN/('smoke_'+benchmark if args.smoke else benchmark);root.mkdir(parents=True,exist_ok=True);GPU4_LOCK.parent.mkdir(parents=True,exist_ok=True);lock=GPU4_LOCK.open('a');fcntl.flock(lock,fcntl.LOCK_EX)
+ if not args.smoke:freeze_protocol(root,benchmark,config,RUN/(benchmark+'_subset.json'))
  cases=json.loads((RUN/(benchmark+'_subset.json')).read_text())['cases'];started=time.monotonic();backend=None
  session_started=time.time();session_file=root/'sessions'/('%d.json'%int(session_started));write(session_file,{'started_unix':session_started,'smoke':args.smoke})
  try:
@@ -127,7 +135,7 @@ def main():
    if (ep/'result.json').exists():continue
    if (ep/'operational_error.json').exists():raise OperationalError('Previous operational error requires inspection: '+case['case_id'])
    wait_for_resources(root)
-   result=run_case(benchmark,case,ep,backend);print('CASE_COMPLETE',benchmark,case['case_id'],json.dumps(result['metrics']),flush=True);aggregate(root,benchmark)
+   result=run_case(benchmark,case,ep,backend,config);print('CASE_COMPLETE',benchmark,case['case_id'],json.dumps(result['metrics']),flush=True);aggregate(root,benchmark)
   summary=aggregate(root,benchmark);summary['session_wall_seconds']=time.monotonic()-started;write(root/'summary.json',summary);write(root/'status.json',{'state':'complete' if summary['complete'] else 'partial','completed':summary['completed'],'updated_unix':time.time()})
  except Exception as e:
   aggregate(root,benchmark);write(root/'status.json',{'state':'paused_error','error_type':type(e).__name__,'error':str(e),'updated_unix':time.time(),'pid':os.getpid()});traceback.print_exc();raise

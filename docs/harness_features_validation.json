@@ -1,0 +1,25 @@
+{
+  "features": [
+    "movement_validation",
+    "scoped_on_demand_experience"
+  ],
+  "scope": [
+    "hm3d_v2",
+    "ovon"
+  ],
+  "new_regression_tests": 12,
+  "existing_gt_tests": 6,
+  "existing_graph_tests": 1,
+  "all_tests_passed": true,
+  "real_library_read_only_query": "passed",
+  "deployed_entrypoint_import": "passed",
+  "original_v0_hashes": "9/9 unchanged",
+  "api_calls": 0,
+  "gpu_rollouts": 0,
+  "r2r_remains_paused": true,
+  "limits": [
+    "Extended schema verified using mock transport; live gateway pilot pending.",
+    "No performance or token-saving claim."
+  ],
+  "deployment": "/data/pjk/benchmarks/harness_features_20261208"
+}

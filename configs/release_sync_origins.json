@@ -122,8 +122,9 @@
   "benchmarks/common.py": {
     "origin": "HM3D-v2 frozen source/common.py",
     "source_sha256": "11f0d7cf9703b7c8b8d417a7a6b9c9ec47eba48011a5182107b69b5214682fdf",
-    "published_sha256": "0700bff8afb95b8689e2add59ab61385007ebb72cf855f8d5793af0fdf8d3bac",
-    "portability_modified": true
+    "published_sha256": "70218054ac253cae6d6a2d86710dcb1258cd0fe85dde21ff6fc09ed0150dea5f",
+    "portability_modified": true,
+    "feature_modified": true
   },
   "benchmarks/evaluation.py": {
     "origin": "HM3D-v2 frozen source/evaluation.py",
@@ -140,8 +141,9 @@
   "benchmarks/geometry_backend.py": {
     "origin": "HM3D-v2 frozen source/geometry_backend.py",
     "source_sha256": "d0ad86909e1bccb519e2fbd3869fbca9021c14ce32a106812ee82764ba4ee6ca",
-    "published_sha256": "6a773768f4e2beaf1c10389856ebd47a7b941379563919facf912e1a35656429",
-    "portability_modified": true
+    "published_sha256": "d11b2a2cca7b91fb35cfc1af8ca756eeadb63e3995f4744efb079a6f3316572a",
+    "portability_modified": true,
+    "feature_modified": true
   },
   "benchmarks/geometry_shim.py": {
     "origin": "HM3D-v2 frozen source/geometry_shim.py",
@@ -158,8 +160,9 @@
   "benchmarks/graph.py": {
     "origin": "HM3D-v2 frozen source/graph.py",
     "source_sha256": "ff01cdb3bc1a129c582baa98fb513358a622f3d1d7e88b321137f0bcedf43c4a",
-    "published_sha256": "ff01cdb3bc1a129c582baa98fb513358a622f3d1d7e88b321137f0bcedf43c4a",
-    "portability_modified": false
+    "published_sha256": "0fa091d0a4e6f120add6245d51084977d8ac34fbf71a03f357f9fc39f22e7f48",
+    "portability_modified": false,
+    "feature_modified": true
   },
   "benchmarks/memory.py": {
     "origin": "HM3D-v2 frozen source/memory.py",
@@ -170,14 +173,16 @@
   "benchmarks/planner.py": {
     "origin": "HM3D-v2 frozen source/planner.py",
     "source_sha256": "81a7bb7ef4a81f7a60142b953feb75a04e9f97546fcdfee7adb6aef446212f04",
-    "published_sha256": "6ce99b3b0cbd0f114e36ca8351f7cf388d21a2757abcd6ca827f3ce26f377ddc",
-    "portability_modified": true
+    "published_sha256": "0da0d7e7e1e12cb554f810d7a6c7b34dfdddfd1252adad24e49240ab8dad9a12",
+    "portability_modified": true,
+    "feature_modified": true
   },
   "benchmarks/run_benchmark.py": {
     "origin": "HM3D-v2 frozen source/run_benchmark.py",
     "source_sha256": "52e9319b63cb3e3f73f2c03335109349fbd9185283e5c5e3bb1ffc4505fa4ed7",
-    "published_sha256": "7fb12159cc5198a16ed9fde75cacb5017fb405d07fa24c0a509c63d399886620",
-    "portability_modified": true
+    "published_sha256": "eaed375812b4b80c6722856cfa9789dfb98fb91fc2baa209d686f7687f2c328f",
+    "portability_modified": true,
+    "feature_modified": true
   },
   "benchmarks/simulator.py": {
     "origin": "HM3D-v2 frozen source/simulator.py",

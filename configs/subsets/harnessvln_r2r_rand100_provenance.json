@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/AgibotGeneral/harnessvln",
+  "revision": "499404551d54688d8187385566a5a55a75471248",
+  "path": "data/datasets/stratified_samples/vlnce_r2r_rand100.json",
+  "url": "https://raw.githubusercontent.com/AgibotGeneral/harnessvln/499404551d54688d8187385566a5a55a75471248/data/datasets/stratified_samples/vlnce_r2r_rand100.json",
+  "sha256": "eefea7c8bf9d5bf7c8cc8d34787b73f140c9dc747a5bc1157223b7cd5f62cc20",
+  "episodes": 100,
+  "note": "Open-Nav start headings differ from the full R2R file; IDs alone do not reproduce Rand100."
+}

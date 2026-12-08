@@ -6,9 +6,11 @@ ETP waypoint subprocess, physical GPU selection, request retries, token accounti
 completed-case skipping and separate scoring adapters. The copied shared code also
 retains LHPR branches for provenance; LHPR is not launched by these commands.
 
-GT experience injection currently applies to **R2R only**. HM3D-v2 and OVON retain
-the V0-style planner without the R2R/RxR experience library. Do not label the ObjectNav
-runs as GT-augmented experiments.
+HM3D-v2 and OVON now support opt-in measured movement and scoped experience
+retrieval; see [HARNESS_FEATURES.md](HARNESS_FEATURES.md). Defaults remain no
+movement guard and no experience. Select `legacy` or `on_demand` explicitly and
+record the configuration when labeling new GT-augmented experiments. R2R/RxR
+use the same optional tools via [their separate entrypoint](VLN_HARNESS_FEATURES.md).
 
 | Setting | HM3D-v2 | HM3D-OVON |
 |---|---|---|
@@ -26,7 +28,8 @@ ObjectNav thresholds match the pinned HarnessVLN configs linked in
 observations retain 12 RGB-D views, RGB224/depth256, 90-degree HFOV, 0.25 m movement
 and 30-degree turns. Navigation uses at most 200 high-level decisions. Native goals,
 semantic annotations and distances are scoring-only; they do not enter GPT prompts.
-Open-loop local movement limitations remain. Historical OVON pilot results used
+The default controller retains open-loop limitations; the optional movement guard
+checks actual displacement and waypoint arrival. Historical OVON pilot results used
 <0.25 m; never merge or relabel those as results from the current <1 m protocol.
 
 ## Independent environments

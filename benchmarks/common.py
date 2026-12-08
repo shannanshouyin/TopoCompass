@@ -1,7 +1,7 @@
 import json,os,time,hashlib
 from pathlib import Path
 import numpy as np
-PROJECT=Path(__file__).resolve().parents[1]
+PROJECT=Path(os.environ.get('TOPOCOMPASS_PROJECT_ROOT',str(Path(__file__).resolve().parents[1]))).resolve()
 BASE=Path(os.environ.get('BENCHMARK_DATA_ROOT',str(PROJECT/'data/benchmarks'))).resolve()
 RUN=Path(os.environ.get('BENCHMARK_RUN_ROOT',str(BASE/'runs/unseen20_20261205')))
 GPU4_LOCK=BASE/'runs/navigation.lock'

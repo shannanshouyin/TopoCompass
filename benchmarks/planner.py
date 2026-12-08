@@ -13,10 +13,13 @@ class Planner:
   self.instructions=CONSTANTS['INSTRUCTIONS']
   if benchmark=='ovon':self.instructions+='\nThis is open-vocabulary object-goal navigation. Find any valid instance of the requested category by visual exploration. No route instruction is supplied. Stop only after approaching the target closely. Never infer that a category is absent merely because it is not currently visible.'
   elif benchmark=='hm3d_v2':self.instructions+='\nThis is object-goal navigation. Find any valid instance of the requested category by visual exploration. No route instruction is supplied. Stop only after approaching the target closely. Never infer that a category is absent merely because it is not currently visible.'
+  elif benchmark in ('r2r','rxr'):pass
   else:self.instructions=self.instructions.replace('before ending the episode','before declaring the current navigation stage complete');self.instructions+='\nThis is one long-horizon task containing multiple ordered navigation stages. Infer the stage order from the full instruction. A stop action marks completion of exactly ONE navigation stage and then continues to the next stage; do not combine multiple stages into one stop. Grab/release are symbolic task context, not physical arm actions. Use the number of previous stop declarations and your visual memory to track progress. The environment does not tell you whether a stop was correct. Preserve memory between stages.'
   self.usage={'requests':0,'input_tokens':0,'output_tokens':0,'total_tokens':0,'cached_input_tokens':0,'reasoning_tokens':0,'failed_requests':0,'requests_without_usage':0,'api_seconds':0.}
+ def validate_decision(self,decision):
+  if not isinstance(decision,dict) or set(decision)!=set(['action','node_id']) or decision['action'] not in ['move','stop','inspect'] or not isinstance(decision['node_id'],str):raise OperationalError('Invalid action schema')
  def decide(self,step,messages):
-  payload={'model':'gpt-6.2-sol','instructions':self.instructions,'input':messages,'max_output_tokens':2048,'text':{'format':{'type':'json_schema','name':'navigation_action','strict':True,'schema':SCHEMA}}}
+  payload={'model':'gpt-6.2-sol','instructions':self.instructions,'input':messages,'max_output_tokens':2048,'text':{'format':{'type':'json_schema','name':'navigation_action','strict':True,'schema':getattr(self,'schema',SCHEMA)}}}
   failures=0
   while True:
    self.seq+=1;self.usage['requests']+=1;start=time.monotonic();record={'step':step,'request_index':self.seq,'started_unix':time.time(),'model_requested':'gpt-6.2-sol'}
@@ -35,7 +38,7 @@ class Planner:
     if data.get('model')!='gpt-6.2-sol':raise OperationalError('Model routing mismatch')
     if data.get('status')!='completed':raise OperationalError('Incomplete API response')
     answer=''.join(c.get('text','') for o in data.get('output',[]) for c in o.get('content',[]) if c.get('type')=='output_text');decision=json.loads(answer)
-    if set(decision)!=set(['action','node_id']) or decision['action'] not in ['move','stop','inspect']:raise OperationalError('Invalid action schema')
+    self.validate_decision(decision)
     return decision
    except (requests.RequestException,OperationalError,ValueError) as e:
     record['error']=str(e).replace(self.key,'[REDACTED]');self.usage['failed_requests']+=1

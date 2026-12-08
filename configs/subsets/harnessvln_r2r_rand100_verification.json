@@ -1,0 +1,11 @@
+{
+  "open_nav_revision": "3a8dcefe5bfdab5192c3c3bf80b14fb096cb08c7",
+  "open_nav_source_url": "https://raw.githubusercontent.com/YanyuanQiao/Open-Nav/3a8dcefe5bfdab5192c3c3bf80b14fb096cb08c7/data/datasets/R2R_VLNCE_v1-2_preprocessed/val_unseen/OpenNav_R2R-CE_100_bertidx.json.gz",
+  "source_sha256": "742f0d064756fba5b530bf0a682ff51928716f1a93a6521e63ae5c43214f893c",
+  "count": 100,
+  "unique_scenes": 10,
+  "ids_equal_official_harness_list": true,
+  "ids_present_in_our_native_r2r": true,
+  "different_start_rotations_vs_our_native_r2r": 100,
+  "note": "No evaluation dataset or start poses were modified. Matching IDs is insufficient to reproduce Open-Nav/HarnessVLN Rand100."
+}
