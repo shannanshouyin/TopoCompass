@@ -1,0 +1,32 @@
+attrs @ file:///home/conda/feedstock_root/build_artifacts/attrs_1722977137225/work
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1725278078093/work/certifi
+charset-normalizer==3.5.3
+colorama @ file:///home/conda/feedstock_root/build_artifacts/colorama_1666700638685/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/cycler_1635519461629/work
+gitdb @ file:///home/conda/feedstock_root/build_artifacts/gitdb_1697791558612/work
+GitPython @ file:///home/conda/feedstock_root/build_artifacts/gitpython_1711991025291/work
+habitat-sim==0.2.3
+idna==3.10
+imageio @ file:///home/conda/feedstock_root/build_artifacts/imageio_1729190692267/work
+imageio-ffmpeg @ file:///home/conda/feedstock_root/build_artifacts/imageio-ffmpeg_1717461632069/work
+importlib-metadata @ file:///home/conda/feedstock_root/build_artifacts/importlib-metadata_1653252814274/work
+kiwisolver @ file:///home/conda/feedstock_root/build_artifacts/kiwisolver_1657953088445/work
+llvmlite==0.39.1
+magnum @ file:///opt/conda/envs/py37/conda-bld/habitat-sim_1670541929029/work/build/deps/magnum-bindings/src/python
+matplotlib @ file:///home/conda/feedstock_root/build_artifacts/matplotlib-suite_1604870960407/work
+networkx==2.6.3
+numba @ file:///home/conda/feedstock_root/build_artifacts/numba_1665771418417/work
+numpy @ file:///home/conda/feedstock_root/build_artifacts/numpy_1649806299270/work
+numpy-quaternion @ file:///home/conda/feedstock_root/build_artifacts/quaternion_1648845577987/work
+Pillow==9.5.0
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/pyparsing_1724616129934/work
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/python-dateutil_1709299778482/work
+requests==2.31.0
+scipy @ file:///home/conda/feedstock_root/build_artifacts/scipy_1637806658031/work
+six @ file:///home/conda/feedstock_root/build_artifacts/six_1620240208055/work
+smmap @ file:///home/conda/feedstock_root/build_artifacts/smmap_1611376390914/work
+tornado @ file:///home/conda/feedstock_root/build_artifacts/tornado_1656937818679/work
+tqdm @ file:///home/conda/feedstock_root/build_artifacts/tqdm_1732497199771/work
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/typing_extensions_1688315532570/work
+urllib3==2.0.7
+zipp @ file:///home/conda/feedstock_root/build_artifacts/zipp_1677313463193/work

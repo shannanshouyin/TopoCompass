@@ -1,8 +1,14 @@
-# TopoCompass — GPT VLN V0
+# TopoCompass — GPT navigation harness
 
 TopoCompass V0 借用 ETP-R1 的在线拓扑图、航点生成和底层连续控制，将高层语义导航与停止决策交给 GPT API。默认模型为 `gpt-6.2-sol`，使用 Responses API 的图像输入与严格 JSON schema。原始 ETP-R1 策略作为对照保留。
 
-这是已完成 20 条 R2R-CE Val-unseen 实验的 **V0 原始代码快照**，不包含经验蒸馏 V1，也没有动态触发或多步计划。`gpt_vln/` 与当时实验源码逐文件一致，校验值见 `configs/v0_source_hashes.json`。
+本发布目录已于 **2026-12-08** 同步最新的 GT 英语经验库接入、HM3D-v2 和 HM3D-OVON 适配。原始 `gpt_vln/` V0 保持逐文件一致，校验值见 `configs/v0_source_hashes.json`。没有加入先前已舍弃的动态触发 V1。
+
+- [GT 经验库提取、检索与 R2R 失败集评测](docs/GT_EXPERIENCE.md)：`gt_experience/`，依赖 `v0_full/` 的断点恢复 worker。
+- [HM3D-v2 / OVON 环境、数据与 20-case 运行说明](docs/BENCHMARKS.md)：`benchmarks/`，独立 Habitat-Sim 环境和 ETP 推理后端。
+- [本次发布清单与验证说明](docs/RELEASE_20261208.md)。
+
+GT 经验仅注入 R2R；HM3D-v2 / OVON 当前采用无经验库的 V0 风格规划器。完整经验库作为独立数据文件分发，不放入代码仓库。以下原 V0 运行说明仍然适用。
 
 ## 架构与决策
 
@@ -12,7 +18,7 @@ TopoCompass V0 借用 ETP-R1 的在线拓扑图、航点生成和底层连续控
 4. `move` 只接受有效 frontier，沿图路径实际回走再执行底层移动；`stop` 只接受已访问节点，并实际尝试返回该节点后停止。
 5. 控制器输出真实落点、碰撞、距离残差与轨迹；重新构图后进行下一次决策。
 
-候选图像来自候选的历史来源节点，并不假装看到了尚未到达的候选位置。GT 只用于结束后的指标计算，不进入 GPT 上下文。V0 绕过 ETP-R1 的语言导航评分，但保留其航点与全景编码作为图构建后端。
+候选图像来自候选的历史来源节点，并不假装看到了尚未到达的候选位置。在原始 V0 中，GT 只用于结束后的指标计算，不进入 GPT 上下文；可选 GT 经验模块仅从训练集提取规则，见上方独立说明。V0 绕过 ETP-R1 的语言导航评分，但保留其航点与全景编码作为图构建后端。
 
 ## 环境
 

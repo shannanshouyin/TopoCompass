@@ -1,0 +1,24 @@
+{
+  "status": "frozen",
+  "source_split": "train",
+  "language": "English",
+  "model": "gpt-6.2-sol",
+  "episodes": 30815,
+  "raw_rules": 54271,
+  "unique_rules": 54271,
+  "merge_method": "Exact condition/action/caveat/theme deduplication; provenance retained, route variants are not independent evidence.",
+  "catalog_sha256": "eb8a43767fc97b95fb14fb0f7657e25e455f700c4c2cb5692d02fb35ade19048",
+  "prompt_sha256": "04428fabad534361ab6299447a27093993c9c4ed418eb0404fb98be9682163f2",
+  "sqlite_sha256": "2e6df359053e6c56e7d4a37bce31265afe71c031164c97cea07c64637c6437f3",
+  "experiences_sha256": "3c04e0049194a13d4458d33799eb181380dd9244cf146e66e81469be8d128cec",
+  "frozen_unix": 1796651097.0798006,
+  "quality_checks": [
+    "100% source coverage",
+    "exact training instruction quote validation",
+    "English-only input",
+    "no val/test input",
+    "valid schema and model routing",
+    "no task-specific identifiers in online rules"
+  ],
+  "limits": "Expert demonstration priors, not observed execution experience. No image grounding, no learned collision recovery. Semantic generalization is not guaranteed."
+}

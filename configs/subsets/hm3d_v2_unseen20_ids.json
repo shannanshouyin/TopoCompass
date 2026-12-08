@@ -1,0 +1,269 @@
+{
+  "seed": 20261207,
+  "sampling": "Uniform random sample without replacement of 20 episodes from all 1000 official HM3D-v2 val episodes; fixed order, no performance-based replacement.",
+  "source_split": "val",
+  "scene_generalization": "unseen",
+  "benchmark": "hm3d_v2",
+  "cases": [
+    {
+      "case_id": "00839-zt1RVoi7PcG_978",
+      "source": "hm3d_objectnav_v2/val/content/zt1RVoi7PcG.json.gz",
+      "source_sha256": "b818e1cfdc9f9ecc218f3142e91a29b0280f2a423614846beda39763316b7c75",
+      "source_episode_index": 0,
+      "episode_id": "978",
+      "scene_id": "val/00839-zt1RVoi7PcG/zt1RVoi7PcG.basis.glb",
+      "episode_sha256": "351d8e07dd58f06d49e27c52b8deedf89ddea8ba0d8a1c367a8221f98051f122",
+      "goals_sha256": "8a90c62fcb1003af44198e949aea1742f5deb79aba6c40c22fa66e7cc3274209",
+      "goal_keys": [
+        "zt1RVoi7PcG.basis.glb_chair"
+      ]
+    },
+    {
+      "case_id": "00810-CrMo8WxCyVb_158",
+      "source": "hm3d_objectnav_v2/val/content/CrMo8WxCyVb.json.gz",
+      "source_sha256": "53e0a31e626baf34cffa19fd76a56b3be06373c2ee7c175e9f6bb98cf67615a1",
+      "source_episode_index": 18,
+      "episode_id": "158",
+      "scene_id": "val/00810-CrMo8WxCyVb/CrMo8WxCyVb.basis.glb",
+      "episode_sha256": "e2b5b2a3a82c797f1830f8378c82341fc3d7c78bdeaf9405506889d5b461d981",
+      "goals_sha256": "307c6dd373074c186c43c2777c4fcfe67b2055221b681ec0985df24326a25ffb",
+      "goal_keys": [
+        "CrMo8WxCyVb.basis.glb_sofa"
+      ]
+    },
+    {
+      "case_id": "00844-q5QZSEeHe5g_807",
+      "source": "hm3d_objectnav_v2/val/content/q5QZSEeHe5g.json.gz",
+      "source_sha256": "c68398a213f81780b8eead3e0913ec0efae723aa40aa05f1be8ff8a739536435",
+      "source_episode_index": 25,
+      "episode_id": "807",
+      "scene_id": "val/00844-q5QZSEeHe5g/q5QZSEeHe5g.basis.glb",
+      "episode_sha256": "c0ea2f58b96038411710f37d8a5952517474c9a2ea33a32fac6494c652fc3288",
+      "goals_sha256": "ecd118dcf409c3188a28f366f5fb38d5c80e49383ef17ace4908f5cb69079065",
+      "goal_keys": [
+        "q5QZSEeHe5g.basis.glb_bed"
+      ]
+    },
+    {
+      "case_id": "00823-7MXmsvcQjpJ_104",
+      "source": "hm3d_objectnav_v2/val/content/7MXmsvcQjpJ.json.gz",
+      "source_sha256": "6042dbeeb8bac7b6633af2714ab40132541af1a6e021fa01e9b1104591c9fc23",
+      "source_episode_index": 20,
+      "episode_id": "104",
+      "scene_id": "val/00823-7MXmsvcQjpJ/7MXmsvcQjpJ.basis.glb",
+      "episode_sha256": "36663fbb6200c79c036eb4d61103adc4c50106ce3743e683d3dfe0b6babc04c0",
+      "goals_sha256": "e418911dde85b2277653f6068cb93e09156c453b6bf9b394824b9ad628b22a50",
+      "goal_keys": [
+        "7MXmsvcQjpJ.basis.glb_plant"
+      ]
+    },
+    {
+      "case_id": "00848-ziup5kvtCCR_953",
+      "source": "hm3d_objectnav_v2/val/content/ziup5kvtCCR.json.gz",
+      "source_sha256": "3efa9cd9cbde5d062cb4eb34a011b15889bd622941058eb9e75b250c39e38f5f",
+      "source_episode_index": 3,
+      "episode_id": "953",
+      "scene_id": "val/00848-ziup5kvtCCR/ziup5kvtCCR.basis.glb",
+      "episode_sha256": "08905f509536235b5129fec9ad5bac9c3c9c77fccde9f6fa6e1768b4abbee053",
+      "goals_sha256": "9b5a62a5a48fa8fa480ae89ba9377a8e107cfe5371439880c4f59cf919fac576",
+      "goal_keys": [
+        "ziup5kvtCCR.basis.glb_tv_monitor"
+      ]
+    },
+    {
+      "case_id": "00876-mv2HUxq3B53_717",
+      "source": "hm3d_objectnav_v2/val/content/mv2HUxq3B53.json.gz",
+      "source_sha256": "8474c7f14e8db5ae5c6ce9f0708d548c6a0d50b3aa88ce3047613f07e8406be3",
+      "source_episode_index": 19,
+      "episode_id": "717",
+      "scene_id": "val/00876-mv2HUxq3B53/mv2HUxq3B53.basis.glb",
+      "episode_sha256": "f79cd4f63eb844006b5af5502d0592ad2cf544f8d425f6045e6b0fe2ba9cfaac",
+      "goals_sha256": "73562663514d135859ea72e6897736a8f5eeb50371139172380578ca9eb66262",
+      "goal_keys": [
+        "mv2HUxq3B53.basis.glb_plant"
+      ]
+    },
+    {
+      "case_id": "00810-CrMo8WxCyVb_148",
+      "source": "hm3d_objectnav_v2/val/content/CrMo8WxCyVb.json.gz",
+      "source_sha256": "53e0a31e626baf34cffa19fd76a56b3be06373c2ee7c175e9f6bb98cf67615a1",
+      "source_episode_index": 8,
+      "episode_id": "148",
+      "scene_id": "val/00810-CrMo8WxCyVb/CrMo8WxCyVb.basis.glb",
+      "episode_sha256": "7a26ffe7dc691badb01c386ae110a17d7bc7af1197106cffb2388e12149e9f3c",
+      "goals_sha256": "dba4b0b04253c33ea098245f4b7210381f49982737aba14525630e8c00b64a82",
+      "goal_keys": [
+        "CrMo8WxCyVb.basis.glb_bed"
+      ]
+    },
+    {
+      "case_id": "00810-CrMo8WxCyVb_146",
+      "source": "hm3d_objectnav_v2/val/content/CrMo8WxCyVb.json.gz",
+      "source_sha256": "53e0a31e626baf34cffa19fd76a56b3be06373c2ee7c175e9f6bb98cf67615a1",
+      "source_episode_index": 6,
+      "episode_id": "146",
+      "scene_id": "val/00810-CrMo8WxCyVb/CrMo8WxCyVb.basis.glb",
+      "episode_sha256": "10a9c0e699c3131ab18e37c94621ba1b95ef59571596e82e2c8da1f5599a844e",
+      "goals_sha256": "721df5f76069da8566e35ba2d996bffd76bd8a9f88c965cb6d9d866e801e3c7c",
+      "goal_keys": [
+        "CrMo8WxCyVb.basis.glb_plant"
+      ]
+    },
+    {
+      "case_id": "00803-k1cupFYWXJ6_661",
+      "source": "hm3d_objectnav_v2/val/content/k1cupFYWXJ6.json.gz",
+      "source_sha256": "36043b415007b00e8ff1d1870513f7c890c3ef64d5436a1e8c3d81ef3cc577f3",
+      "source_episode_index": 18,
+      "episode_id": "661",
+      "scene_id": "val/00803-k1cupFYWXJ6/k1cupFYWXJ6.basis.glb",
+      "episode_sha256": "fd6538674ee2fde6a0d9122e1cf96e8f9c2e8370ae46219d935345353e75a1e5",
+      "goals_sha256": "b581015e4675268c9fa91602185b380f3fd82f6b814a5ab5909c579670a6058d",
+      "goal_keys": [
+        "k1cupFYWXJ6.basis.glb_plant"
+      ]
+    },
+    {
+      "case_id": "00880-Nfvxx8J5NCo_336",
+      "source": "hm3d_objectnav_v2/val/content/Nfvxx8J5NCo.json.gz",
+      "source_sha256": "147504d3040795f54da6bb3989b0489d66c47b02308a0127aea6639a85dc79c1",
+      "source_episode_index": 1,
+      "episode_id": "336",
+      "scene_id": "val/00880-Nfvxx8J5NCo/Nfvxx8J5NCo.basis.glb",
+      "episode_sha256": "b44df85057f426e29905cd5c57538d278f1359e73414073f7b9a348af298e9c1",
+      "goals_sha256": "d60bcf3fb49410fecff1da40276efb1238a4db812c728f42e7310585597e206f",
+      "goal_keys": [
+        "Nfvxx8J5NCo.basis.glb_tv_monitor"
+      ]
+    },
+    {
+      "case_id": "00869-MHPLjHsuG27_318",
+      "source": "hm3d_objectnav_v2/val/content/MHPLjHsuG27.json.gz",
+      "source_sha256": "196b02c75ecd64bdc08d2bbf2ad4159380402083855618578659ccd6abd3d0d5",
+      "source_episode_index": 11,
+      "episode_id": "318",
+      "scene_id": "val/00869-MHPLjHsuG27/MHPLjHsuG27.basis.glb",
+      "episode_sha256": "c5b77b17c47f08c6d6a584e41c554fdee86be3988e82ba77bfe7d0511a1e2604",
+      "goals_sha256": "1ead191e978a1e06148f5eb9a35927e3680d056b98e9844e8cc6aa47b0bbe17f",
+      "goal_keys": [
+        "MHPLjHsuG27.basis.glb_plant"
+      ]
+    },
+    {
+      "case_id": "00862-LT9Jq6dN3Ea_306",
+      "source": "hm3d_objectnav_v2/val/content/LT9Jq6dN3Ea.json.gz",
+      "source_sha256": "6931ff6ee712794f772965c398a2102142600669faf354fa25531f36ba2a9c4f",
+      "source_episode_index": 27,
+      "episode_id": "306",
+      "scene_id": "val/00862-LT9Jq6dN3Ea/LT9Jq6dN3Ea.basis.glb",
+      "episode_sha256": "e82f8fd38570071f60ab1e852282bdbfd0e2c434d8499ecf1f75a0943fa3a06f",
+      "goals_sha256": "f8fc496fa8328d6221eb56b7d6f009f0aedbf7706e8617e1cd39a3307a636f53",
+      "goal_keys": [
+        "LT9Jq6dN3Ea.basis.glb_toilet"
+      ]
+    },
+    {
+      "case_id": "00823-7MXmsvcQjpJ_85",
+      "source": "hm3d_objectnav_v2/val/content/7MXmsvcQjpJ.json.gz",
+      "source_sha256": "6042dbeeb8bac7b6633af2714ab40132541af1a6e021fa01e9b1104591c9fc23",
+      "source_episode_index": 1,
+      "episode_id": "85",
+      "scene_id": "val/00823-7MXmsvcQjpJ/7MXmsvcQjpJ.basis.glb",
+      "episode_sha256": "ef86eaca8fba274bd6de37765206d6c0c98576c39ccac6b5332f3efb4be5e9f4",
+      "goals_sha256": "bb0ade74603c86b383f08126d99604cdc2c7a1cefd8843fc866a8fbd63ec12ac",
+      "goal_keys": [
+        "7MXmsvcQjpJ.basis.glb_sofa"
+      ]
+    },
+    {
+      "case_id": "00877-4ok3usBNeis_25",
+      "source": "hm3d_objectnav_v2/val/content/4ok3usBNeis.json.gz",
+      "source_sha256": "742cbb85de5f5673f85663caaa774d52bd74935a0084d1657fca20424afd10a4",
+      "source_episode_index": 25,
+      "episode_id": "25",
+      "scene_id": "val/00877-4ok3usBNeis/4ok3usBNeis.basis.glb",
+      "episode_sha256": "b3d43c65cb4961274c94590ea8c9537dc3b16adfe5aa372cf57f33099ba90035",
+      "goals_sha256": "bb35780a66b8483dfe5167032ccb3de2b5f2bd4534bf87dff60547fa04a37a3f",
+      "goal_keys": [
+        "4ok3usBNeis.basis.glb_sofa"
+      ]
+    },
+    {
+      "case_id": "00890-6s7QHgap2fW_83",
+      "source": "hm3d_objectnav_v2/val/content/6s7QHgap2fW.json.gz",
+      "source_sha256": "9ad01b637841b4af53ec0663aefaa7568cb78bfc23698c16026ce85ee47a048c",
+      "source_episode_index": 27,
+      "episode_id": "83",
+      "scene_id": "val/00890-6s7QHgap2fW/6s7QHgap2fW.basis.glb",
+      "episode_sha256": "129ce6bc0602a4555dc775d90ab0a6361357872b63fea009fcfdc7e46bdf56de",
+      "goals_sha256": "a0f412207c1027b61bae27410c45889adbe1f6d0d5dda030f1059c68112730c7",
+      "goal_keys": [
+        "6s7QHgap2fW.basis.glb_tv_monitor"
+      ]
+    },
+    {
+      "case_id": "00815-h1zeeAwLh9Z_621",
+      "source": "hm3d_objectnav_v2/val/content/h1zeeAwLh9Z.json.gz",
+      "source_sha256": "cc961c2e3f89af02c85f1f62f097974a6616d052b6d892c6b8fee54c5c6e3fac",
+      "source_episode_index": 6,
+      "episode_id": "621",
+      "scene_id": "val/00815-h1zeeAwLh9Z/h1zeeAwLh9Z.basis.glb",
+      "episode_sha256": "80e64d1b15696950a71e7393c2ed10fad9ff65793b84f638533ba9b296bd9d3a",
+      "goals_sha256": "2aa6f68eafa6da1950bca0e81be5aba0331364b4cd379075bb59d345a2c40a40",
+      "goal_keys": [
+        "h1zeeAwLh9Z.basis.glb_plant"
+      ]
+    },
+    {
+      "case_id": "00821-eF36g7L6Z9M_606",
+      "source": "hm3d_objectnav_v2/val/content/eF36g7L6Z9M.json.gz",
+      "source_sha256": "26b74f7f5aa81e8861b8c666c238c1842834448c5adbd2443315f92ba2457d66",
+      "source_episode_index": 19,
+      "episode_id": "606",
+      "scene_id": "val/00821-eF36g7L6Z9M/eF36g7L6Z9M.basis.glb",
+      "episode_sha256": "c6079266a05fddcd4944eb2e1ce8fa83d27d086384e89aaf92de80589f7a7944",
+      "goals_sha256": "54869ec9097277e9dcca4577cdee4d35b7f6abeb2c39bde96867cb751824078e",
+      "goal_keys": [
+        "eF36g7L6Z9M.basis.glb_toilet"
+      ]
+    },
+    {
+      "case_id": "00832-qyAac8rV8Zk_826",
+      "source": "hm3d_objectnav_v2/val/content/qyAac8rV8Zk.json.gz",
+      "source_sha256": "fc08c0ff7ffd391c4f30be307ff5f6085a683ff532ee2119388ca31e1e9e7583",
+      "source_episode_index": 16,
+      "episode_id": "826",
+      "scene_id": "val/00832-qyAac8rV8Zk/qyAac8rV8Zk.basis.glb",
+      "episode_sha256": "e1d15b5a0004ce08694eedcccf18cee810be24649ec9b2259586bba213bf6971",
+      "goals_sha256": "7a340ae0d51b96bf92c83afef6b4c91382d79ad61eb0f94cce0985addc40ccc5",
+      "goal_keys": [
+        "qyAac8rV8Zk.basis.glb_sofa"
+      ]
+    },
+    {
+      "case_id": "00869-MHPLjHsuG27_326",
+      "source": "hm3d_objectnav_v2/val/content/MHPLjHsuG27.json.gz",
+      "source_sha256": "196b02c75ecd64bdc08d2bbf2ad4159380402083855618578659ccd6abd3d0d5",
+      "source_episode_index": 19,
+      "episode_id": "326",
+      "scene_id": "val/00869-MHPLjHsuG27/MHPLjHsuG27.basis.glb",
+      "episode_sha256": "3f590822022cb42696105c39e04f68e0bf58ec6b8da4a76191914e5ad2524b13",
+      "goals_sha256": "1ead191e978a1e06148f5eb9a35927e3680d056b98e9844e8cc6aa47b0bbe17f",
+      "goal_keys": [
+        "MHPLjHsuG27.basis.glb_plant"
+      ]
+    },
+    {
+      "case_id": "00839-zt1RVoi7PcG_998",
+      "source": "hm3d_objectnav_v2/val/content/zt1RVoi7PcG.json.gz",
+      "source_sha256": "b818e1cfdc9f9ecc218f3142e91a29b0280f2a423614846beda39763316b7c75",
+      "source_episode_index": 20,
+      "episode_id": "998",
+      "scene_id": "val/00839-zt1RVoi7PcG/zt1RVoi7PcG.basis.glb",
+      "episode_sha256": "f7a601bf244c1da410b435866a1a48de2d380c8c77e753504686d90d37ff6b6e",
+      "goals_sha256": "763176f2a814c9619e6bcb9f24ae8624ed90b42da696c8fe850072170864b864",
+      "goal_keys": [
+        "zt1RVoi7PcG.basis.glb_toilet"
+      ]
+    }
+  ]
+}

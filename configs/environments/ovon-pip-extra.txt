@@ -1,0 +1,4 @@
+# Install after the explicit conda lock, not instead of it.
+requests==2.31.0
+networkx==2.6.3
+Pillow==9.5.0

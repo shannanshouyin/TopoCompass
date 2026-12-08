@@ -1,0 +1,31 @@
+{
+  "revision": "harness-objectnav-1m-20261205",
+  "scope": "Success thresholds only; observation, controller and action-budget protocol are not changed.",
+  "benchmarks": {
+    "ovon": {
+      "success_distance_m": 1.0,
+      "comparison": "<",
+      "distance_to": "goal_viewpoints_geodesic"
+    },
+    "hm3d_v2": {
+      "success_distance_m": 1.0,
+      "comparison": "<",
+      "distance_to": "goal_viewpoints_geodesic"
+    },
+    "lhpr": {
+      "success_distance_m": 1.0,
+      "comparison": "<",
+      "distance_to": "stage_targets_geodesic"
+    },
+    "r2rce_reference": {
+      "success_distance_m": 3.0,
+      "comparison": "<=",
+      "distance_to": "endpoint_geodesic",
+      "read_only_reference": true
+    }
+  },
+  "sources": [
+    "https://github.com/AgibotGeneral/harnessvln/blob/499404551d54688d8187385566a5a55a75471248/habitat_extensions/config/objectnav_v2.yaml",
+    "https://github.com/AgibotGeneral/harnessvln/blob/499404551d54688d8187385566a5a55a75471248/habitat_extensions/config/objectnav_ovon.yaml"
+  ]
+}
